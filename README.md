@@ -1,6 +1,6 @@
 # A Proof of Uthkarsha's Conjecture on Minimal Recurrences for Triangular-Lattice Rectangles
 
-**gqieyib** · Preprint 1.0 · 13 December 2026
+**gqieyib** · Preprint 1.0 · 13 December 2026 · [DOI 10.5281/zenodo.25153997](https://doi.org/10.5281/zenodo.25153997)
 
 [Read the paper (PDF)](paper.pdf) · [中文全文 (PDF)](paper.zh.pdf) · [Exact checks](verify.py) · [English source](paper.typ) · [中文源码](paper.zh.typ)
 
@@ -40,6 +40,12 @@ typst compile paper.zh.typ
 ## Authorship and review
 
 OpenAI Codex developed the arguments, drafted the manuscripts in both languages, and wrote and ran the checks under the direction of gqieyib. The workflow used [Scientific Agent Skills](https://doi.org/10.48550/arXiv.2609.00065). This AI-assisted preprint has not been peer reviewed or formally verified. No claim of priority is made. Please use the [issue tracker](https://github.com/gqieyib/triangular-lattice-recurrence/issues) for corrections or references to earlier work.
+
+## Citation
+
+gqieyib (2026). *A Proof of Uthkarsha's Conjecture on Minimal Recurrences for Triangular-Lattice Rectangles* (Version 1.0) [Preprint]. Zenodo. [doi:10.5281/zenodo.25153997](https://doi.org/10.5281/zenodo.25153997).
+
+The [archived GitHub snapshot](https://github.com/gqieyib/triangular-lattice-recurrence/tree/7dea04ce51805eef80e5f052b9e2f42e36f2f698) matches the seven files deposited on [Zenodo](https://zenodo.org/records/25153997).
 
 ## Licenses
 
